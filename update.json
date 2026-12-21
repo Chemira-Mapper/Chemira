@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.2",
-  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.2/ChimeraLite-0.2.apk",
-  "notes": "• No more camera flick when you spam W and move the mouse in small steps with Lift when still on\n• Look: new \"Stay down while walking\" under Lift after. While you spam WASD keys the aim finger stays down. Holding a key steady lifts as usual\n• Aim and the joystick press again faster after a lift\n• Launch check: a Fix button for phone settings that games can notice\n• Visual: one cut works near and far, and the background around it is removed by itself\n• Visual: Edit picture, with a brush, Undo, Start again and an Outline tool\n• Visual: starts seeing at once after Play, no need to press Play again\n• Known problem: on tablets Rhythm can still tap at the wrong time. A fix comes later"
+  "versionCode": 15,
+  "versionName": "0.3",
+  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.3/ChimeraLite-0.3.apk",
+  "notes": "• Visual: \"Wait between taps\" really holds now. At 1000 ms it taps at most once a second\n• Visual: a scissors cut keeps its background. Edit picture opens on Outline\n• Visual: drag the yellow \"see\" dot in the editor to move the \"Show what it sees\" window\n• Visual: new \"How sharp\" (Normal / Sharp) for far or tiny targets\n• New hotkey \"Open Visual\": opens your Visual settings in the game, press again to go back\n• Show keys (F9) looks like the editor's buttons"
 }
