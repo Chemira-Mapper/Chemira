@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.3",
-  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.3/ChimeraLite-0.3.apk",
-  "notes": "• Visual: \"Wait between taps\" really holds now. At 1000 ms it taps at most once a second\n• Visual: a scissors cut keeps its background. Edit picture opens on Outline\n• Visual: drag the yellow \"see\" dot in the editor to move the \"Show what it sees\" window\n• Visual: new \"How sharp\" (Normal / Sharp) for far or tiny targets\n• New hotkey \"Open Visual\": opens your Visual settings in the game, press again to go back\n• Show keys (F9) looks like the editor's buttons"
+  "versionCode": 16,
+  "versionName": "0.4",
+  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.4/ChimeraLite-0.4.apk",
+  "notes": "• Typing in a box: your Open recoil / Open Visual hotkeys work now, and Ctrl+C / Ctrl+V copy and paste between boxes\n• Visual: a new one stays when you press Cancel, even with no picture yet\n• Visual: new ones start with a small watch area in the middle, and Sharp on\n• Visual: new \"Size\" slider: drag left / right to make the watch area smaller or bigger\n• Visual: new \"Hold\": the finger stays down as long as it sees the thing, and lifts when it is gone\n• Visual: \"Show what it sees\" no longer watches the whole screen right after the game starts"
 }
