@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "0.6",
-  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.6/ChimeraLite-0.6.apk",
-  "notes": "• Open the app once with internet after this update. Rhythm is downloaded with your premium key now and stays locked until then\n• Rhythm: many misses in hard songs are fixed: long notes that touch, cross or meet, quick side swipes, yellow notes and thin zigzags\n• Rhythm: flicks and long notes that change lane work again\n• Rhythm: its settings no longer close the app\n• Games: a game you hold no longer gets stuck when the mapper starts\n• Recoil control: its hotkey works on the first press after the screen turns\n• Account: shows the hours when premium has a day or less left"
+  "versionCode": 19,
+  "versionName": "0.6a",
+  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.6a/ChimeraLite-0.6a.apk",
+  "notes": "• Open the app once with internet after this update. Rhythm is downloaded with your premium key now and stays locked until then\n• Rhythm: many misses in hard songs are fixed: long notes that touch, cross or meet, quick side swipes, yellow notes and thin zigzags\n• Rhythm: flicks and long notes that change lane work again\n• Rhythm: its settings no longer close the app\n• Games: a game you hold no longer gets stuck when the mapper starts\n• Recoil control: its hotkey works on the first press after the screen turns\n• Account: shows the hours when premium has a day or less left\n• Account: Remove license from this phone, to use your key on another phone"
 }
