@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "0.4",
-  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.4/ChimeraLite-0.4.apk",
-  "notes": "• Typing in a box: your Open recoil / Open Visual hotkeys work now, and Ctrl+C / Ctrl+V copy and paste between boxes\n• Visual: a new one stays when you press Cancel, even with no picture yet\n• Visual: new ones start with a small watch area in the middle, and Sharp on\n• Visual: new \"Size\" slider: drag left / right to make the watch area smaller or bigger\n• Visual: new \"Hold\": the finger stays down as long as it sees the thing, and lifts when it is gone\n• Visual: \"Show what it sees\" no longer watches the whole screen right after the game starts"
+  "versionCode": 17,
+  "versionName": "0.5",
+  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.5/ChimeraLite-0.5.apk",
+  "notes": "• One key can press several buttons now. Tap a button to set its order on that key and the gap between presses\n• The Layouts page is now called Games. Hold a game and drag it to change the order\n• Games: a Play button shows on a game when your mouse is over it\n• Games: a bar shows how far the check is while a game opens. Leave the app and it stops\n• Joystick > Randomization settings: Overshoot is new. Now and then the thumb slides outside the ring and stays there, also with Curvy glide. It is off (0) until you set it: start at 20 to 30 %"
 }
