@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "0.3a",
-  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.3a/ChimeraLite-0.3a.apk",
-  "notes": "• Fixed: the camera no longer flicks when you spam WASD together with fire or another key\n• Fixed: a screen recording no longer turns black when Auto-tune, Visual or Rhythm starts\n• Fixed: with Invisible off, the pointer, the floating icon and the status bar now show in recordings and on more screen casts\n• Fixed: Visual sometimes did not start watching the screen\n• New: Clear a keybind (Settings, Hotkeys). Pick the key that empties a keybind\n• New: the Free cursor key also brings the mouse back into the game when it is already out\n• New: Auto-tune starts on the type that fits your game. A type you picked yourself stays"
+  "versionCode": 34,
+  "versionName": "0.3b",
+  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.3b/ChimeraLite-0.3b.apk",
+  "notes": "• New: a guide in Randomization settings. Move a slider and the joystick shows what it does, with a short text\n• New: Breathing speed, and the other Breathing sliders go higher. The settings are now in groups\n• New start numbers for the joystick in games with strict touch checks. A slider you moved yourself keeps its number\n• Fixed: the camera no longer flicks when you spam WASD together with fire or another key\n• Fixed: a screen recording no longer turns black when Auto-tune, Visual or Rhythm starts\n• Fixed: with Invisible off, the pointer, the floating icon and the status bar now show in recordings and on more screen casts\n• Fixed: Visual sometimes did not start watching the screen\n• New: Clear a keybind (Settings, Hotkeys). Pick the key that empties a keybind\n• New: the Free cursor key also brings the mouse back into the game when it is already out\n• New: Auto-tune starts on the type that fits your game. A type you picked yourself stays"
 }
