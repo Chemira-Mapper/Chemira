@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "0.2",
-  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.2/ChimeraLite-0.2.apk",
-  "notes": "• Better, Rhythm: a long note that ends in a side swipe is held and swiped with the same finger, also when it curves over into the next lane\n• Better, Rhythm: very fast slides, one lane after the other, are followed in time\n• Better, Rhythm: a long note that ends in a pink note in the first or last lane is swiped with the same finger\n• After this update, open the app once with internet. Rhythm downloads its new part by itself, at the latest with the next daily check"
+  "versionCode": 32,
+  "versionName": "0.3",
+  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.3/ChimeraLite-0.3.apk",
+  "notes": "• Fixed: a screen recording no longer turns black when Auto-tune, Visual or Rhythm starts\n• Fixed: with Invisible off, the pointer, the floating icon and the status bar now show in recordings and on more screen casts\n• Fixed: Visual sometimes did not start watching the screen\n• New: Clear a keybind (Settings, Hotkeys). Pick the key that empties a keybind\n• New: the Free cursor key also brings the mouse back into the game when it is already out\n• New: Auto-tune starts on the type that fits your game. A type you picked yourself stays"
 }
