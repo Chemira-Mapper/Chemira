@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "0.3",
-  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.3/ChimeraLite-0.3.apk",
-  "notes": "• Fixed: a screen recording no longer turns black when Auto-tune, Visual or Rhythm starts\n• Fixed: with Invisible off, the pointer, the floating icon and the status bar now show in recordings and on more screen casts\n• Fixed: Visual sometimes did not start watching the screen\n• New: Clear a keybind (Settings, Hotkeys). Pick the key that empties a keybind\n• New: the Free cursor key also brings the mouse back into the game when it is already out\n• New: Auto-tune starts on the type that fits your game. A type you picked yourself stays"
+  "versionCode": 33,
+  "versionName": "0.3a",
+  "url": "https://github.com/DeadEyeZJhin/Chemira/releases/download/v0.3a/ChimeraLite-0.3a.apk",
+  "notes": "• Fixed: the camera no longer flicks when you spam WASD together with fire or another key\n• Fixed: a screen recording no longer turns black when Auto-tune, Visual or Rhythm starts\n• Fixed: with Invisible off, the pointer, the floating icon and the status bar now show in recordings and on more screen casts\n• Fixed: Visual sometimes did not start watching the screen\n• New: Clear a keybind (Settings, Hotkeys). Pick the key that empties a keybind\n• New: the Free cursor key also brings the mouse back into the game when it is already out\n• New: Auto-tune starts on the type that fits your game. A type you picked yourself stays"
 }
