@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "0.4c",
-  "url": "https://github.com/Chemira-Mapper/Chemira/releases/download/v0.4c/ChimeraLite-0.4c.apk",
-  "notes": "• Important: don't stay on a version older than 0.4b. If another mapper was used on your phone, it can get you frozen or banned\n• New: a small box tells you when a new version is here, with an Install button. Tap its text to fold it, swipe it up to hide it\n• New: Contact us on Telegram, on the Account page\n• New: Self Activation, the easiest way to activate, with no PC. It opens every switch it needs, one after the other\n• New: Visual, Recoil, Macro and Rhythm each have their own page now, step by step. Tap the button on the game, or the new Recoil and Visual icons in the editor\n• New: the main choices are big boxes with a picture, so you see what each one does\n• New: Visual can also look for a word on the screen (Text), next to Picture and Colour\n• New: Macro steps without typing: Record, or add taps, holds, swipes and waits. Numbered dots on the game show where each step taps\n• New: Rhythm has buttons for what goes wrong: too early, too late, misses notes, taps extra\n• New layouts start with a slower Look speed (25) and with Lift when still on. Your saved layouts keep their own numbers\n• Only one Rhythm button is on at a time, so two no longer tap together\n• Starting a game is quicker: the protection check now fixes things by itself, without asking\n• Fixed: layouts you deleted no longer come back after you reinstall and import. After a reinstall you may have to type your key again\n• Fixed: Cut from game and Read from game sometimes said \"That didn't work\""
+  "versionCode": 41,
+  "versionName": "0.5",
+  "url": "https://github.com/Chemira-Mapper/Chemira/releases/download/v0.5/ChimeraLite-0.5.apk",
+  "notes": "• Important: don't stay on a version older than 0.4b. If another mapper was used on your phone, it can get you frozen or banned\n• Fixed: the camera could flick to the side when a macro slid on the joystick and Lift when still was on"
 }
