@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "0.5",
-  "url": "https://github.com/Chemira-Mapper/Chemira/releases/download/v0.5/ChimeraLite-0.5.apk",
-  "notes": "• Important: don't stay on a version older than 0.4b. If another mapper was used on your phone, it can get you frozen or banned\n• Fixed: the camera could flick to the side when a macro slid on the joystick and Lift when still was on"
+  "versionCode": 42,
+  "versionName": "0.5a",
+  "url": "https://github.com/Chemira-Mapper/Chemira/releases/download/v0.5a/ChimeraLite-0.5a.apk",
+  "notes": "• Important: don't stay on a version older than 0.4b. If another mapper was used on your phone, it can get you frozen or banned\n• Fixed: the camera could flick to the side when a macro slid on the joystick and Lift when still was on\n• Fixed: a Visual that looks for Text could make your game lag (Android 14 and newer)\n• New in Recoil control > Switch guns preset: When to look. Pick your guns while you hold a key, when you press a key, or when your Bag / Map key opens the bag. Lighter for your phone than By itself\n• Faster: with a key or Bag / Map, gun names are read sooner\n• Record a log now also writes down when your game drops FPS and what was busy then. Got lag? Turn it on in Settings, play, and send us the log"
 }
