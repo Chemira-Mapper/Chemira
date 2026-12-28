@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "0.9",
-  "url": "https://github.com/Chemira-Mapper/Chemira/releases/download/v0.9/ChimeraLite-0.9.apk",
-  "notes": "• Self Activation: the box for the pairing code no longer gets lost. Swiped it away by accident? It comes back by itself. Closed the pairing popup and opened it again? The box drops down again\n• You can also type the pairing code in the small Activation line in your notifications. Tap its arrow to open it\n• Coming from 0.8b or older: the first Start after this update needs internet once"
+  "versionCode": 53,
+  "versionName": "0.9a",
+  "url": "https://github.com/Chemira-Mapper/Chemira/releases/download/v0.9a/ChimeraLite-0.9a.apk",
+  "notes": "• Self Activation: the box for the pairing code no longer gets lost. Swiped it away by accident? It comes back by itself. Closed the pairing popup and opened it again? The box drops down again\n• You can also type the pairing code in the small Activation line in your notifications. Tap its arrow to open it\n• New in 0.9a, Macro: a macro that opens your bag, does something in it and taps its X now turns Play mode back on by itself, like when you tap the X with your finger\n• The first Start after this update needs internet once. After that Chimera also starts without it"
 }
