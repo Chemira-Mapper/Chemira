@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "0.9a",
-  "url": "https://github.com/Chemira-Mapper/Chemira/releases/download/v0.9a/ChimeraLite-0.9a.apk",
-  "notes": "• Self Activation: the box for the pairing code no longer gets lost. Swiped it away by accident? It comes back by itself. Closed the pairing popup and opened it again? The box drops down again\n• You can also type the pairing code in the small Activation line in your notifications. Tap its arrow to open it\n• New in 0.9a, Macro: a macro that opens your bag, does something in it and taps its X now turns Play mode back on by itself, like when you tap the X with your finger\n• The first Start after this update needs internet once. After that Chimera also starts without it"
+  "versionCode": 54,
+  "versionName": "1.0",
+  "url": "https://github.com/Chemira-Mapper/Chemira/releases/download/v1.0/ChimeraLite-1.0.apk",
+  "notes": "• Bag / Map: new Simple mode, on by default. Your mouse stays free until you press the bag key or your Play key again, so clicking the X no longer starts aiming by itself. Liked the old way? Turn Simple mode off in the settings of your Bag / Map button\n• Macro: a macro that opens your bag and taps its X still makes you aim again by itself\n• Mouse wheel: up to 5 scroll boxes for each game, in Settings, Mouse\n• Settings are easier to find: icons on the tabs, a new order, shorter texts and a Reset button\n• Button settings: the important things are on top, the rest is under More settings. Most buttons have a Reset too\n• New pictures for the Play mode and Fire buttons in the editor\n• Recoil control: swap your two guns in the bag and the recoil stays with the gun in your hand\n• The first Start after this update needs internet once. After that Chimera also starts without it"
 }
